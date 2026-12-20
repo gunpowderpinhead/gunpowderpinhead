@@ -1,6 +1,5 @@
 # gunpowderpinhead
 hi
 
-[my website](https://antmenth.github.io/).
-
-
+# current projects:
+## • FFXII Native PC Port

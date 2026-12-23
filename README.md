@@ -2,4 +2,4 @@
 hi
 
 # current projects:
-## • FFXII Native PC Port
+## • FFXIII Native PC Port
